@@ -90,7 +90,7 @@ Timeline: Enrolled August 2024 | Expected Graduation: August 2028
 1. Visage Link – Local-First Real-Time AI Avatar System (2025) [GitHub: https://github.com/zevlord]
    - Built an offline-first conversational AI avatar combining local LLM reasoning (quantized Qwen 2.5 7B via Ollama) and custom GPT-SoVITS voice synthesis for zero-shot Japanese speech.
    - Integrated with 3D VTuber avatars via VSeeFace using VMC / OSC protocols.
-   - Designed word-level audio streaming to cut perceived response latency so audio begins before LLM generation finishes.
+   - Designed sentence-level token streaming via an async queue to cut perceived response latency so audio begins before LLM generation finishes.
    - Managed persistent conversational context using SQLite, tuned strictly to operate within an 8GB VRAM consumer GPU budget.
 
 2. Retail Sales & Inventory Forecasting at Scale (2025)

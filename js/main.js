@@ -1944,7 +1944,7 @@ function copyEmailToClipboard(e) {
     }
 
     if (q.includes('visage') || q.includes('avatar') || q.includes('voice') || q.includes('llm') || q.includes('sovits') || q.includes('qwen')) {
-      return "<strong>Visage Link</strong> is Nikki's voice AI companion system. It integrates a 3D VTuber avatar via VSeeFace (VMC/OSC protocol), local quantized <strong>Qwen 2.5 7B</strong> inference via Ollama, word-level streaming with custom <strong>GPT-SoVITS</strong> for Japanese speech synthesis, and SQLite memory—all tuned within an 8GB VRAM constraint.";
+      return "<strong>Visage Link</strong> is Nikki's voice AI companion system. It integrates a 3D VTuber avatar via VSeeFace (VMC/OSC protocol), local quantized <strong>Qwen 2.5 7B</strong> inference via Ollama, sentence-level token streaming via an async queue with custom <strong>GPT-SoVITS</strong> for Japanese speech synthesis, and SQLite memory—all tuned within an 8GB VRAM constraint.";
     }
 
     if (q.includes('forecast') || q.includes('retail') || q.includes('prophet') || q.includes('sarimax') || q.includes('transaction')) {
